@@ -1,12 +1,19 @@
 {
   "eyebrow": "Performance marketing agency · Dhaka",
+  "eyebrow_bn": "Performance marketing agency · ঢাকা",
   "headline_line_1": "We run your ads,",
+  "headline_line_1_bn": "আমরা ads run করি,",
   "headline_line_2": "make your videos",
+  "headline_line_2_bn": "ভিডিও বানাই,",
   "headline_line_3": "and track every sale.",
+  "headline_line_3_bn": "প্রতিটা Sale ট্র্যাক করি।",
   "intro": "We plan your campaigns, shoot the content, build the pages and set up the tracking. So you can see which taka brought back a sale and which one didn't.",
+  "intro_bn": "Campaign প্ল্যান, content শুট, পেজ বানানো আর tracking সেটআপ — সব আমরা করি। তাই আপনি দেখতে পারবেন কোন টাকাটা সেল এনেছে, আর কোনটা আনেনি।",
   "button_1_text": "Get a free audit",
+  "button_1_text_bn": "ফ্রি audit নিন",
   "button_1_link": "/contact",
   "button_2_text": "See our work",
+  "button_2_text_bn": "আমাদের কাজ দেখুন",
   "button_2_link": "/work",
   "rotator_words": [
     "Meta Ads",
@@ -19,45 +26,19 @@
     "Content Support",
     "Server-Side Tracking"
   ],
-  "hero_strip": "Ads · Video · Websites · Tracking",
-  "slides": [
-    {
-      "name": "Meta Ads",
-      "image": "/images/meta_ads_card_icon.webp"
-    },
-    {
-      "name": "Google Ads",
-      "image": "/images/google_ads_card_on_burgundy_gradient.webp"
-    },
-    {
-      "name": "TikTok Ads",
-      "image": "/images/tiktok_ads_card_stack.webp"
-    },
-    {
-      "name": "Video & Creative Production",
-      "image": "/images/video__creative_production_badge.webp"
-    },
-    {
-      "name": "Website Design & Development",
-      "image": "/images/website_design__development_emblem.webp"
-    },
-    {
-      "name": "Graphics Design",
-      "image": "/images/graphic_design_monitor_icon.webp"
-    },
-    {
-      "name": "Email Marketing",
-      "image": "/images/email_marketing_card.webp"
-    },
-    {
-      "name": "Content Support",
-      "image": "/images/content_support_card.webp"
-    },
-    {
-      "name": "Server-Side Tracking",
-      "image": "/images/server-side_tracking_analytics.webp"
-    }
+  "rotator_words_bn": [
+    "Meta Ads",
+    "Google Ads",
+    "TikTok Ads",
+    "Video Production",
+    "Website Design",
+    "Graphics Design",
+    "Email Marketing",
+    "Content Support",
+    "Server-Side Tracking"
   ],
+  "hero_strip": "Ads · Video · Websites · Tracking",
+  "hero_strip_bn": "Ads · ভিডিও · ওয়েবসাইট · Tracking",
   "stats": [
     {
       "label": "Years in business",
@@ -75,24 +56,5 @@
       "label": "Brands served",
       "label_bn": "ব্র্যান্ডের সাথে কাজ"
     }
-  ],
-  "eyebrow_bn": "Performance marketing agency · ঢাকা",
-  "headline_line_1_bn": "আপনার ads চালাই,",
-  "headline_line_2_bn": "ভিডিও বানাই,",
-  "headline_line_3_bn": "প্রতিটা সেল ট্র্যাক করি।",
-  "intro_bn": "Campaign প্ল্যান, content শুট, পেজ বানানো আর tracking সেটআপ — সব আমরা করি। তাই আপনি দেখতে পারবেন কোন টাকাটা সেল এনেছে, আর কোনটা আনেনি।",
-  "button_1_text_bn": "ফ্রি audit নিন",
-  "button_2_text_bn": "আমাদের কাজ দেখুন",
-  "rotator_words_bn": [
-    "Meta Ads",
-    "Google Ads",
-    "TikTok Ads",
-    "Video Production",
-    "Website Design",
-    "Graphics Design",
-    "Email Marketing",
-    "Content Support",
-    "Server-Side Tracking"
-  ],
-  "hero_strip_bn": "Ads · ভিডিও · ওয়েবসাইট · Tracking"
+  ]
 }
