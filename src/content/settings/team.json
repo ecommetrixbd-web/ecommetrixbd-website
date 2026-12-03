@@ -2,43 +2,53 @@
   "members": [
     {
       "name": "Ahmed Russell",
-      "role": "Founder & CEO"
+      "role": "Founder & CEO",
+      "photo": "/images/web_profile_1.webp"
     },
     {
-      "name": "Nahid Hasan",
-      "role": "Co-Founder & Creative Director"
+      "name": "Muhammad Nahid Hasan",
+      "role": "Co-Founder & Creative Director",
+      "photo": "/images/web_profile_10.webp"
     },
     {
       "name": "Rijwan Ahmed",
-      "role": "Project Manager"
+      "role": "Project Manager",
+      "photo": "/images/web_profile_5.webp"
     },
     {
       "name": "Abu Bakar Siddique",
-      "role": "Digital Marketing Executive"
+      "role": "Digital Marketing Executive",
+      "photo": "/images/web_profile_3.webp"
     },
     {
       "name": "Saba Tabassum",
-      "role": "Assistant Digital Marketing Executive"
+      "role": "Assistant Digital Marketing Executive",
+      "photo": "/images/web_profile_7.webp"
     },
     {
-      "name": "Muhammad Rifat Islam",
-      "role": "Software Engineer"
+      "name": "Motiur Rahaman",
+      "role": "Junior Digital Marketing Executive",
+      "photo": "/images/web_profile_6.webp"
     },
     {
       "name": "Rahidul Islam",
-      "role": "Sales Executive"
+      "role": "Sales Executive",
+      "photo": "/images/web_profile_2.webp"
     },
     {
-      "name": "Rajib",
-      "role": "Senior Video Editor"
+      "name": "Muhammad Rifat Islam",
+      "role": "Software Engineer",
+      "photo": "/images/web_profile_9.webp"
     },
     {
-      "name": "Shishir Roy",
-      "role": "Senior Video Editor"
+      "name": "Rajib Ahmed",
+      "role": "Senior Video Editor",
+      "photo": "/images/web_profile_11.webp"
     },
     {
       "name": "Nahar",
-      "role": "Graphics Designer"
+      "role": "Graphics Designer",
+      "photo": "/images/web_profile_8.webp"
     }
   ]
 }
