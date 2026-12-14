@@ -5,14 +5,22 @@
   "items": [
     {
       "title": "Brand film",
+      "title_bn": "ব্রান্ড ফিল্ম",
       "category": "Brand video",
+      "category_bn": "ব্রান্ড ভিডিও ",
       "format": "wide",
+      "video_url": "https://youtu.be/nmXvoYNcSA8",
+      "thumbnail": "/images/Thumbnail - Content That Sells.png",
       "on_homepage": true
     },
     {
       "title": "Short-form ad",
+      "title_bn": "শোর্ট ফর্ম এডস",
       "category": "9:16",
+      "category_bn": "রিলস",
       "format": "tall",
+      "video_url": "https://youtube.com/shorts/PolRy_npEoY",
+      "thumbnail": "/images/Real Estate Cover - From Footage to Sold Out.png",
       "on_homepage": true
     },
     {
